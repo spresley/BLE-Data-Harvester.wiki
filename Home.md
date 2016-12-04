@@ -1,4 +1,4 @@
-Welcome to the BLE-Data-Harvester wiki!
+This Xcode project implements a data harvester that collects data from BLE nodes advertising a specific service. In this case it is the Room Monitor Service.
 
 # Configurable Parameters
 
