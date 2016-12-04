@@ -6,4 +6,9 @@ There are three configurable parameters when interacting with the Room Sensing N
 
 1. timerPauseInterval - the amount of time the app will pause between scans (currently 10 seconds)  
 2. timerScanInterval - the amount of time the app will scan for (currently 2 seconds)  
-3. gatherDataInterval - the amount of time the app will wait before collecting data from a node again (currently 60 seconds)
+3. gatherDataInterval - the amount of time the app will wait before collecting data from a node again (currently 60 seconds)  
+  
+
+# Accessing Characteristic Values  
+
+Within the FirstViewController the variables rawLightLevel and rawActivityLevel will be updated with the most recently obtained values from the sensor node's _Most Recent Light Level_ and _Most Recent Activity State_ characteristics.
